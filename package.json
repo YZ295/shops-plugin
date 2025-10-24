@@ -1,0 +1,20 @@
+{
+  "name": "shops-plugin",
+  "version": "1.0.0",
+  "description": "商家列表查询插件",
+  "main": "shopsPlugin.js",
+  "scripts": {
+    "start": "node shopsPlugin.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "shops",
+    "plugin",
+    "express"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT"
+}
